@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1, initial-scale=1.0">
+    <title>Static method in class</title>
+</head>
+<body>
+    <center><h1>JS static method in class</h1></center>
+    <p id="my"></p>
+    <p id="fav"></p>
+    <script>
+        class Car {
+            constructor(company) {
+                this.carcompany = company;
+            }
+            static my() {
+                return "My";
+            }
+            static favorite(x) {
+                return "favorite car is ." + x.carcompany; 
+            }
+        }
+        firstcar = new Car("Farrari");
+
+        document.getElementById("my").innerHTML = Car.my();
+
+        document.getElementById("fav").innerHTML = Car.favorite(firstcar);
+    </script>
+</body>
+</html>
